@@ -99,7 +99,5 @@ By combining Microsoft Excel and Tableau, I transformed logistics data into mean
 
 ---
 
-**👤 Author:** Your Name  
-**🔗 Portfolio:** [Your Portfolio Link]  
-**💼 LinkedIn:** [Your LinkedIn Profile]  
-**🐙 GitHub:** [Your GitHub Profile]
+ **💼 LinkedIn:** [https;//www.linkedin.com/in/abdul-kareem-arogundade-a136553a3]  
+
